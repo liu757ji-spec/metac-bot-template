@@ -720,14 +720,14 @@ if __name__ == "__main__":
         extra_metadata_in_explanation=True,
         llms={
             "default": GeneralLlm(
-                model="openrouter/z-ai/glm-5.3:free",
+                model="github/gpt-4o",
                 temperature=0.3,
                 timeout=160,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "summarizer": "github/gpt-4o-mini",
             "researcher": "no_research",
-            "parser": "openrouter/google/gemma-4-31b-it:free",
+            "parser": "github/gpt-4o-mini",
         },
     )
 
